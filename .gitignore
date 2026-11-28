@@ -1,0 +1,26 @@
+# Gradle & Build
+.gradle/
+build/
+out/
+
+# IDEs
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.classpath
+.project
+.settings/
+bin/
+
+# Minecraft Runtime & Logs
+run/
+logs/
+*.log
+
+# OS & JVM Temp Files
+.DS_Store
+Thumbs.db
+hs_err_pid*.log
+replay_pid*.log
